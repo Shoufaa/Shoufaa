@@ -15,8 +15,8 @@
 <h3 align="left">Connect with me:</h3>
 <p align="left">
 <a href="https://github.com/Shoufaa" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/github.svg" alt="Shoufaa" height="30" width="40" /></a>
-<a href="https://fb.com/Faa" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="Faa" height="30" width="40" /></a>
-<a href="https://instagram.com/@shoufaa_" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="@shoufaa_" height="30" width="40" /></a>
+<a href="https://www.facebook.com/share/1MuhbHbi11/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="Faa" height="30" width="40" /></a>
+<a href="https://instagram.com/@shoufaa_" target="blank"><img align="center" src="https://www.instagram.com/shoufaa_?knvt=amt2NGx6eGttOGtk" alt="@shoufaa_" height="30" width="40" /></a>
 </p>
 
 <h3 align="left">Languages and Tools:</h3>
