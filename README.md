@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Muhammad Daffa Hilmi Yudhistiro
+# 👋 Hello, I'm Muhammad Daffa Hilmi Yudhistiro
 
 ## 💫 About Me:
 - 🔭 Diploma student in **Informatics Engineering** at **Politeknik Negeri Indramayu** & student
