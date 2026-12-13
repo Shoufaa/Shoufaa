@@ -1,7 +1,7 @@
 # 👋 Hi, I'm Muhammad Daffa Hilmi Yudhistiro
 
 ## 💫 About Me:
-- 🔭 Diploma student in **Informatics Engineering** at **Politeknik Negeri Indramayu** & student at **Universitas Terbuka**
+- 🔭 Diploma student in **Informatics Engineering** at **Politeknik Negeri Indramayu** & student
 - 💻 Focused on **Full-Stack Web Development**, **UI/UX & Graphic Design**, and **System & Network Administration**
 - 🚀 Currently building the **HIMATIF Organizational Management System** (Laravel, Vue.js, Inertia.js, Bootstrap) and personal web/UI projects
 - 🌱 Exploring modern full-stack architectures, Linux networking (Debian/Ubuntu, DNS, DHCP, SSL/TLS), and Wireshark packet analysis
